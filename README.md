@@ -1,24 +1,40 @@
 # Bonjour, je suis Oussama 👋
 
-**Ingénieur statisticien** intéressé par la statistique, le machine learning et l'utilisation des données pour mieux comprendre les questions sociales.
+## Ingénieur statisticien · Python · Machine Learning · Données sociales
 
-## Ce que je fais
+Je transforme des données en décisions claires : indicateurs, modèles explicables et outils simples à utiliser.
 
-- analyse et interprétation de données ;
-- indicateurs statistiques ;
-- modèles de machine learning explicables ;
-- automatisation et organisation de données avec Python et Excel.
+> Mon fil conducteur : **statistique + données sociales + intelligence artificielle**, avec des résultats compréhensibles par les décideurs.
 
-## Projet en avant
+## 🚀 Projets en avant
 
-### [Prévision de la demande d'aide sociale](https://github.com/sanadOussama/ml-prevision-demande-aide-sociale)
+| Projet | Question | Méthode | Résultat |
+|---|---|---|---|
+| [Prévision de la demande d'aide sociale](https://github.com/sanadOussama/ml-prevision-demande-aide-sociale) | Quelles communes risquent une demande élevée ? | Régression logistique en Python pur | **74,7 % d'exactitude** sur données synthétiques |
+| [Tableau de bord d'indicateurs sociaux](https://github.com/sanadOussama/tableau-bord-indicateurs-sociaux) | Comment suivre les indicateurs clés d'un territoire ? | KPI, alertes et rapport HTML automatique | Rapport généré en une commande |
+| [Analyse des ventes en gros](https://github.com/sanadOussama/analyse-ventes-gros) | Quels clients, produits et dettes surveiller ? | Analyse des ventes, prévision et risque client | Synthèse décisionnelle automatique |
 
-Modèle de régression logistique en Python pur pour prévoir une demande élevée d'aide sociale à partir d'indicateurs de communes. Projet réalisé avec des données synthétiques, avec évaluation et interprétation des coefficients.
+## 🧭 Ce que je sais faire
 
-## Outils
+- **Statistique** : indicateurs, échantillonnage, interprétation, qualité des données ;
+- **Machine learning** : classification, évaluation, explicabilité des modèles ;
+- **Data** : nettoyage, automatisation, tableaux de bord, rapports ;
+- **Outils métier** : Python, Excel, Git et GitHub.
 
-Python · Statistique · Machine Learning · Excel · Git · GitHub
+## 🛠️ Boîte à outils
 
-## Objectif
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge)
+![Statistique](https://img.shields.io/badge/Statistique-2E7D32?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Construire des projets clairs, utiles et bien documentés, à l'intersection de la statistique, des données sociales et de l'intelligence artificielle.
+## 🌱 En ce moment
+
+- je renforce mes bases en statistique appliquée et en machine learning ;
+- je construis des projets publics, documentés et testés ;
+- je m'intéresse aux données publiques et aux indicateurs sociaux au Maroc.
+
+## 🤝 Collaboration
+
+Je suis ouvert aux échanges autour de la statistique, des données sociales, de l'automatisation Excel/Python et des projets de machine learning explicable.
