@@ -1,16 +1,24 @@
-## Hi there 👋
+# Bonjour, je suis Oussama 👋
 
-<!--
-**sanadOussama/sanadOussama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingénieur statisticien** intéressé par la statistique, le machine learning et l'utilisation des données pour mieux comprendre les questions sociales.
 
-Here are some ideas to get you started:
+## Ce que je fais
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- analyse et interprétation de données ;
+- indicateurs statistiques ;
+- modèles de machine learning explicables ;
+- automatisation et organisation de données avec Python et Excel.
+
+## Projet en avant
+
+### [Prévision de la demande d'aide sociale](https://github.com/sanadOussama/ml-prevision-demande-aide-sociale)
+
+Modèle de régression logistique en Python pur pour prévoir une demande élevée d'aide sociale à partir d'indicateurs de communes. Projet réalisé avec des données synthétiques, avec évaluation et interprétation des coefficients.
+
+## Outils
+
+Python · Statistique · Machine Learning · Excel · Git · GitHub
+
+## Objectif
+
+Construire des projets clairs, utiles et bien documentés, à l'intersection de la statistique, des données sociales et de l'intelligence artificielle.
